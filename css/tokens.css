@@ -1,0 +1,135 @@
+/* Tokens de DESIGN.md. Único lugar donde viven colores, tamaños y espaciados.
+   La paleta son solo los cinco colores de Estela. Los tonos intermedios
+   (texto secundario, líneas, fondos hundidos) son mezclas de esos cinco,
+   nunca colores nuevos. Sin blanco ni negro puros. */
+
+@font-face { font-family: "Lato"; font-weight: 300; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/Lato-Light.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 400; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/Lato-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 700; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/Lato-Bold.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 900; font-style: normal; font-display: swap;
+  src: url("../assets/fonts/Lato-Black.woff2") format("woff2"); }
+
+:root {
+  /* Paleta de Estela */
+  --color-noche: #050a30;
+  --color-papel: #f8f6f1;
+  --color-violeta: #a855f7;
+  --color-rojo: #ff3b5c;
+  --color-naranjo: #fe8a01;
+
+  /* Roles, modo claro */
+  --bg: var(--color-papel);
+  --bg-sunk: color-mix(in srgb, var(--color-noche) 5%, var(--color-papel));
+  --surface: var(--color-papel);
+  --slot: color-mix(in srgb, var(--color-noche) 9%, var(--color-papel));
+  --fg: var(--color-noche);
+  --fg-2: color-mix(in srgb, var(--color-noche) 72%, var(--color-papel));
+  --line: color-mix(in srgb, var(--color-noche) 15%, transparent);
+  --line-strong: var(--color-noche);
+  --track: color-mix(in srgb, var(--color-noche) 9%, transparent);
+  --hover: color-mix(in srgb, var(--color-noche) 6%, transparent);
+  --selected: color-mix(in srgb, var(--color-violeta) 16%, var(--color-papel));
+  --accent: var(--color-violeta);
+  --logo: var(--color-violeta);
+  --selection: var(--color-violeta);
+  --selection-fg: var(--color-papel);
+  --focus: var(--color-violeta);
+  --btn-bg: var(--color-noche);
+  --btn-fg: var(--color-papel);
+  --btn-bg-hover: var(--color-violeta);
+  --btn-fg-hover: var(--color-noche);
+  --night: var(--color-noche);
+  --on-night: color-mix(in srgb, var(--color-papel) 92%, var(--color-noche));
+  --on-night-2: color-mix(in srgb, var(--color-papel) 68%, var(--color-noche));
+  --night-line: color-mix(in srgb, var(--color-papel) 16%, transparent);
+  --night-raised: color-mix(in srgb, var(--color-papel) 7%, var(--color-noche));
+  --photo-filter: none;
+
+  /* Tipografía */
+  --font-sans: Lato, "Helvetica Neue", Arial, sans-serif;
+  --fs-display: clamp(2.75rem, 6.2vw, 4.75rem);
+  --fs-headline: clamp(1.875rem, 3.4vw, 2.625rem);
+  --fs-title: 1.3125rem;
+  --fs-lead: clamp(1.1875rem, 1.7vw, 1.375rem);
+  --fs-body: 1.125rem;
+  --fs-body-sm: 1rem;
+  --fs-small: 0.875rem;
+  --fs-stat: clamp(2.5rem, 4.6vw, 3.75rem);
+  --fs-menu: clamp(2.25rem, 9vw, 3rem);
+
+  /* Radios */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  /* Espaciado */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+  --space-4xl: 96px;
+  --space-5xl: 128px;
+
+  /* Layout */
+  --container: 1160px;
+  --gutter: 24px;
+  --band-pad: 64px;
+  --nav-height: 72px;
+  --measure: 62ch;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 960px) {
+  :root { --gutter: 48px; --band-pad: 112px; }
+}
+
+/* Baja estimulación (fondo noche): preferencia del sistema, salvo que la persona haya elegido modo claro */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: var(--color-noche);
+    --bg-sunk: color-mix(in srgb, var(--color-papel) 4%, var(--color-noche));
+    --surface: color-mix(in srgb, var(--color-papel) 4%, var(--color-noche));
+    --slot: color-mix(in srgb, var(--color-papel) 9%, var(--color-noche));
+    --fg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
+    --logo: var(--fg);
+    --selection: var(--color-papel);
+    --selection-fg: var(--color-noche);
+    --fg-2: color-mix(in srgb, var(--color-papel) 66%, var(--color-noche));
+    --line: color-mix(in srgb, var(--color-papel) 15%, transparent);
+    --line-strong: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
+    --track: color-mix(in srgb, var(--color-papel) 12%, transparent);
+    --hover: color-mix(in srgb, var(--color-papel) 8%, transparent);
+    --selected: color-mix(in srgb, var(--color-violeta) 24%, var(--color-noche));
+    --btn-bg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
+    --btn-fg: var(--color-noche);
+    --photo-filter: brightness(0.88);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: var(--color-noche);
+  --bg-sunk: color-mix(in srgb, var(--color-papel) 4%, var(--color-noche));
+  --surface: color-mix(in srgb, var(--color-papel) 4%, var(--color-noche));
+  --slot: color-mix(in srgb, var(--color-papel) 9%, var(--color-noche));
+  --fg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
+  --logo: var(--fg);
+  --selection: var(--color-papel);
+  --selection-fg: var(--color-noche);
+  --fg-2: color-mix(in srgb, var(--color-papel) 66%, var(--color-noche));
+  --line: color-mix(in srgb, var(--color-papel) 15%, transparent);
+  --line-strong: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
+  --track: color-mix(in srgb, var(--color-papel) 12%, transparent);
+  --hover: color-mix(in srgb, var(--color-papel) 8%, transparent);
+  --selected: color-mix(in srgb, var(--color-violeta) 24%, var(--color-noche));
+  --btn-bg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
+  --btn-fg: var(--color-noche);
+  --photo-filter: brightness(0.88);
+}

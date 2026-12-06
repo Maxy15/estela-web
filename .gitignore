@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Material de trabajo que no se publica:
+# comentarios y wireframes de Paulina (privado)
+/feedback/
+# copia de los documentos de docs/
+/md/
+# Lato original en .ttf; la web usa assets/fonts/*.woff2
+/fonts/
+
+# Herramientas
+.claude/
+.impeccable/
+.vscode/

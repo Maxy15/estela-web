@@ -1,0 +1,17 @@
+{
+  "convocatoria": {
+    "id": "2026-01",
+    "titulo": "Construyamos el próximo mazo",
+    "estado": "abierta",
+    "cierre": "2027-01-31",
+    "opciones": [
+      "Trabajo y estudio",
+      "Viajes",
+      "Celebraciones",
+      "Descanso y recuperación",
+      "Comunicación con el entorno"
+    ],
+    "resultados": null,
+    "elegida": null
+  }
+}
