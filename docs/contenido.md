@@ -69,7 +69,7 @@ Tres cartas: Frío en la nuca o la frente · Lentes oscuros a mano · Un kit lis
 - **+1.000 M** personas viven con migraña en el mundo. *Fuente: Ashina et al., 2021*
 - **10,4 %** de la población en Chile, más de dos millones de personas. *Fuente: Lisicki et al., 2026*
 - **3 de 4** personas con migraña son mujeres. *Fuente: Casas-Limón et al., 2024*
-- **8.ª** causa de años vividos con discapacidad en el mundo. *Fuente: GBD 2023 Headache Collaborators, 2025*
+- **8va** causa de años vividos con discapacidad en el mundo. *Fuente: GBD 2023 Headache Collaborators, 2025*
 
 ---
 
