@@ -47,6 +47,11 @@
   --night-line: color-mix(in srgb, var(--color-papel) 16%, transparent);
   --night-raised: color-mix(in srgb, var(--color-papel) 7%, var(--color-noche));
   --photo-filter: none;
+  /* Fondos de las cuatro piezas en El sistema (solo celular) */
+  --tone-1: color-mix(in srgb, var(--color-violeta) 7%, var(--color-papel));
+  --tone-2: color-mix(in srgb, var(--color-noche) 5%, var(--color-papel));
+  --tone-3: color-mix(in srgb, var(--color-violeta) 15%, var(--color-papel));
+  --tone-4: var(--color-papel);
 
   /* Tipografía */
   --font-sans: Lato, "Helvetica Neue", Arial, sans-serif;
@@ -124,6 +129,10 @@
     --btn-bg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
     --btn-fg: var(--color-noche);
     --photo-filter: brightness(0.88);
+    --tone-1: color-mix(in srgb, var(--color-violeta) 10%, var(--color-noche));
+    --tone-2: color-mix(in srgb, var(--color-papel) 5%, var(--color-noche));
+    --tone-3: color-mix(in srgb, var(--color-violeta) 20%, var(--color-noche));
+    --tone-4: var(--color-noche);
   }
 }
 
@@ -145,4 +154,8 @@
   --btn-bg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
   --btn-fg: var(--color-noche);
   --photo-filter: brightness(0.88);
+  --tone-1: color-mix(in srgb, var(--color-violeta) 10%, var(--color-noche));
+  --tone-2: color-mix(in srgb, var(--color-papel) 5%, var(--color-noche));
+  --tone-3: color-mix(in srgb, var(--color-violeta) 20%, var(--color-noche));
+  --tone-4: var(--color-noche);
 }

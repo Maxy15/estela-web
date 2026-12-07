@@ -282,6 +282,13 @@
 @media (min-width: 960px) { .closing { grid-template-columns: minmax(0, 1fr) auto; } }
 
 /* ---------- El sistema: pieza a dos columnas ---------- */
+/* En celular, cada pieza tiene su propio fondo para separarlas claramente */
+@media (max-width: 959px) {
+  .band--tone-1 { background: var(--tone-1); }
+  .band--tone-2 { background: var(--tone-2); }
+  .band--tone-3 { background: var(--tone-3); }
+  .band--tone-4 { background: var(--tone-4); padding-top: var(--band-pad); }
+}
 .feature { display: grid; gap: var(--space-2xl); align-items: center; }
 .feature__title { margin-top: var(--space-sm); }
 .feature__desc { margin-top: var(--space-sm); color: var(--fg-2); max-width: 40ch; font-size: var(--fs-lead); font-weight: 300; line-height: 1.45; }
@@ -501,7 +508,6 @@
 @media (min-width: 960px) { .community { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-4xl); } }
 .community__intro { max-width: 30rem; }
 @media (min-width: 960px) { .community__intro { position: sticky; top: var(--space-xl); } }
-@media (min-width: 960px) { .pin { width: 96px; height: 96px; flex: none; }
 .pin-frame { margin: 0; aspect-ratio: 4 / 3; display: grid; place-items: center; border-radius: var(--radius-md); background: var(--slot); }
 .pin-frame .pin { width: min(44%, 220px); height: auto; }
 /* Foto real del distintivo: vertical, recortada a 4:3 centrada en el pin */
