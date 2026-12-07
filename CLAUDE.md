@@ -114,7 +114,7 @@ Un JSON no se puede leer con `fetch` abriendo el HTML directo desde el disco: pr
 
 1. **Lo físico primero.** No agregues funcionalidades que reemplacen un componente físico: nada de registro digital del dolor, cartas interactivas o clasificables, catálogo completo de saberes ni versión digital del dispositivo. La tarjeta y el dispositivo se muestran como ilustraciones estáticas; Saberes muestra solo tres cartas por mazo. Si se te ocurre algo nuevo, aplica la regla de diseño de `docs/planificacion.md` y pregunta.
 2. **Sin redes sociales ni gamificación.** Sin cuentas, perfiles, comentarios, "me gusta", notificaciones, rachas ni puntos.
-3. **Baja estimulación.** Sin blanco puro, sin degradados ni brillos (en especial con el violeta), sin sombras, sin parallax, sin carruseles ni video en reproducción automática. Nada parpadea.
+3. **Baja estimulación.** Sin blanco puro, sin degradados ni brillos en la estructura de la página (en especial con el violeta; solo se permiten dentro de figuras de objetos como el pin, ver `DESIGN.md`), sin sombras, sin parallax, sin carruseles ni video en reproducción automática. Nada parpadea.
 4. **Una acción principal por página**, con el botón primario.
 5. **Accesibilidad AA:** contraste según `DESIGN.md`, foco visible, todo usable con teclado, HTML semántico (`header`, `nav`, `main`, `section` con encabezado, `footer`), un solo `h1` por página, enlace "Saltar al contenido" al inicio.
 6. **Sin seguimiento.** Nada de analytics, píxeles ni scripts de terceros.

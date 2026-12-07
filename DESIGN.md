@@ -181,7 +181,9 @@ Mezclas en uso (modo claro): texto secundario = noche 72 % sobre papel (7,5:1); 
 
 **The Ink-on-Accent Rule.** Sobre violeta, rojo o naranjo el texto es siempre noche.
 
-**The Flat Violet Rule.** El violeta es siempre plano. Nunca degradados ni resplandores.
+**The Flat Violet Rule.** El violeta es siempre plano en la estructura de la página: fondos, bandas, tarjetas, botones, bordes y texto. Nunca degradados ni resplandores ahí.
+
+**The Pin Exception.** Los degradados se permiten solo dentro de figuras e ilustraciones de objetos, como el pin del distintivo, para imitar los colores del objeto real (noche, violeta y rojo, mezclados desde la paleta). Nunca en la estructura de la página, nunca con resplandor ni brillo.
 
 **The Four Axes Rule.** Los cuatro ejes comparten el violeta y se distinguen por nombre y pictograma (los de `feedback/iconos.png`): el logo de Estela (Reconocer), nodos conectados (Compartir), anillos concéntricos (Cuidar), círculo punteado con centro (Pertenecer).
 
@@ -283,7 +285,7 @@ Fondo noche, texto papel al 90 %, secundario papel al 66 %, bandas hundidas con 
 
 ### Don't:
 - **Don't** usar blanco puro (#ffffff) ni fondos de color saturado que ocupen más de un tercio de la pantalla.
-- **Don't** usar degradados, resplandores, neón ni glassmorphism, sobre todo con el violeta: nada de estética genérica de IA.
+- **Don't** usar degradados, resplandores, neón ni glassmorphism en la estructura de la página (fondos, bandas, tarjetas, botones, texto), sobre todo con el violeta: nada de estética genérica de IA. La única excepción son los degradados dentro de figuras de objetos, como el pin (ver The Pin Exception).
 - **Don't** usar sombras de ningún tipo.
 - **Don't** escribir texto en violeta, rojo o naranjo.
 - **Don't** agregar colores fuera de los cinco de la paleta; los intermedios salen de mezclarlos.

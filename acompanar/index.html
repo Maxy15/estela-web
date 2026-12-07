@@ -44,8 +44,8 @@
       <p>Acompañar no es resolver. Es creerle, preguntar qué necesita y respetar la respuesta.</p>
     </div>
     <div class="moments">
-      <article class="moment">
-        <p class="moment__step">1</p>
+      <article class="moment moment--before">
+        <span class="moment__mark" aria-hidden="true"></span>
         <h3>Antes de la crisis</h3>
         <ul>
           <li>Pregunta qué le ayuda durante una crisis.</li>
@@ -53,8 +53,8 @@
           <li>Acuerden cómo puedes ayudar sin que tenga que explicarlo en ese momento.</li>
         </ul>
       </article>
-      <article class="moment">
-        <p class="moment__step">2</p>
+      <article class="moment moment--during">
+        <span class="moment__mark" aria-hidden="true"></span>
         <h3>Durante la crisis</h3>
         <ul>
           <li>Apaga o atenúa las luces, baja el volumen y evita olores fuertes.</li>
@@ -62,8 +62,8 @@
           <li>Habla poco y en voz baja. No le pidas que explique cómo se siente.</li>
         </ul>
       </article>
-      <article class="moment">
-        <p class="moment__step">3</p>
+      <article class="moment moment--after">
+        <span class="moment__mark" aria-hidden="true"></span>
         <h3>Después de la crisis</h3>
         <ul>
           <li>La recuperación también cuesta: puede durar uno o dos días más.</li>
@@ -107,15 +107,17 @@
         <p>Quien lleva la estrella de Estela vive con migraña. No significa que necesite ayuda en ese momento ni que quiera hablar del tema. Significa que su experiencia existe y que hay otras personas que la reconocen.</p>
       </div>
     </div>
-    <figure class="pin-frame"><svg class="pin" viewBox="0 0 240 240" role="img" aria-label="Distintivo de Estela: un pin redondo con la estrella violeta"><circle cx="120" cy="120" r="112" fill="#f8f6f1" stroke="#a855f7" stroke-width="8"/><circle cx="120" cy="120" r="96" fill="none" stroke="#a855f7" stroke-width="1.5" opacity=".45"/><g transform="translate(46 46) scale(.148)"><path fill="#a855f7" stroke="#a855f7" stroke-linejoin="round" stroke-width="6" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></g></svg></figure>
+    <figure class="pin-frame"><svg class="pin" viewBox="0 0 240 240" role="img" aria-label="Distintivo de Estela: un pin redondo con la estrella sobre un degradado de violeta a rojo"><defs><linearGradient id="pin-base" x1="0" y1="0.5" x2="1" y2="0.5"><stop offset="0" stop-color="#5a2fc0"/><stop offset=".5" stop-color="#8a2a8f"/><stop offset="1" stop-color="#c8263f"/></linearGradient><linearGradient id="pin-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050a30" stop-opacity=".9"/><stop offset=".55" stop-color="#050a30" stop-opacity="0"/></linearGradient><radialGradient id="pin-bottom" cx=".5" cy="1" r=".6"><stop offset="0" stop-color="#d63a9c" stop-opacity=".85"/><stop offset="1" stop-color="#d63a9c" stop-opacity="0"/></radialGradient></defs><circle cx="120" cy="120" r="114" fill="#9fa0ab"/><circle cx="120" cy="120" r="106" fill="url(#pin-base)"/><circle cx="120" cy="120" r="106" fill="url(#pin-bottom)"/><circle cx="120" cy="120" r="106" fill="url(#pin-top)"/><g transform="translate(52 52) scale(.136)"><path fill="#f8f6f1" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></g></svg></figure>
   </div>
 </section>
 
-<section class="band" aria-labelledby="h-urgente">
+<section class="band band--sunk" aria-labelledby="h-urgente">
   <div class="container">
     <div class="notice">
-      <h2 id="h-urgente">Cuándo buscar atención urgente</h2>
-      <p>Llama al SAMU 131 o ve a un servicio de urgencia si aparece:</p>
+      <div class="notice__head">
+        <h2 class="notice__title" id="h-urgente"><svg class="notice__icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="20.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M24 13v14" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="34" r="2.3" fill="currentColor"/></svg>Cuándo buscar atención urgente</h2>
+        <p>Llama al SAMU 131 o ve a un servicio de urgencia si aparece:</p>
+      </div>
       <ul>
         <li>Un dolor de cabeza repentino y explosivo, o “el peor de su vida”.</li>
         <li>Debilidad o adormecimiento en una parte del cuerpo, dificultad para hablar, confusión o desmayo.</li>
@@ -124,7 +126,7 @@
         <li>Dolor de cabeza después de un golpe fuerte en la cabeza.</li>
         <li>Síntomas nuevos o distintos a sus crisis habituales.</li>
       </ul>
-      <p class="fuente">Fuentes: <a href="../recursos/index.html#fuentes">MedlinePlus; University Hospitals Sussex NHS</a></p>
+      <p class="fuente notice__source">Fuentes: <a href="../recursos/index.html#fuentes">MedlinePlus; University Hospitals Sussex NHS</a></p>
     </div>
   </div>
 </section>
