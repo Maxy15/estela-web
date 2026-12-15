@@ -25,6 +25,7 @@ Interruptor: **Baja estimulación** (fondo noche y nada se mueve; se recuerda en
 
 **Estela**
 Proyecto de título, Escuela de Diseño UC, 2026.
+Desarrollado por Paulina Tobar y Max Yáñez
 Contacto: paulina.tobar@uc.cl
 
 **Navegación** (en vertical): El sistema · La migraña · Saberes · Acompañar
@@ -148,7 +149,7 @@ Anotar cada crisis ayuda a ver patrones que la memoria no retiene. Pero registra
 - **54 %** quiere registrar sus crisis · **10 %** lo hace de manera constante
 *Fuente: Encuesta exploratoria de Estela, personas con migraña frecuente (n = 151)*
 
-**Ilustración estática** de la tarjeta (ejemplo de una semana). Filas: Fuerte, Media y Leve con la estrella de Estela (rojo de cefalea, color de postdromo y beige de pródromo); Medicamento 1 con un rombo violeta y Medicamento 2 con un cuadrado naranjo, ambos de puntas redondeadas. Lo no registrado va en oscuro. Ejemplo: lunes fuerte con medicamento 1, miércoles media con medicamento 2, viernes leve. Resumen: 3 días con migraña · 1 fuerte · 1 media · 1 leve. Pie: La tarjeta es física: una presión por día, sin pantallas en plena crisis.
+**Ilustración estática** de la tarjeta (ejemplo de una semana). Filas: Fuerte, Media y Leve con la estrella de Estela (rojo de cefalea, color de postdromo y beige de pródromo); Medicamento 1 con un rombo violeta y Medicamento 2 con un cuadrado naranjo, ambos de puntas redondeadas. Lo no registrado va en oscuro. Ejemplo: lunes fuerte (marcadas fuerte, media y leve) con medicamento 1, miércoles media (marcadas media y leve) con medicamento 2, viernes leve. Resumen: 3 días con migraña · 1 fuerte · 1 media · 1 leve. Pie: La tarjeta es física: una presión por día, sin pantallas en plena crisis.
 **Botón (principal):** Conocer la tarjeta de registro → `/sistema#reconocer`
 
 ### Por qué vale la pena
