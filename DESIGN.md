@@ -248,7 +248,16 @@ Etiqueta, pista de noche al 9 % y relleno violeta plano, valor en Bold con cifra
 Pestañas (`role="tablist"`, flechas del teclado) con una barra de color por fase: pródromo violeta, aura naranjo, cefalea rojo, postdromo secundario. La fase activa se invierte (fondo noche). Sin JavaScript se leen las cuatro fases una bajo otra.
 
 ### Cartas de saberes
-Fondo de superficie, borde fino, radio 12 px, nombre de la familia en Small (solo fuera de la vista por mazo), título en Bold y texto secundario. En Saberes se agrupan por familia: nombre del mazo a la izquierda, tres cartas a la derecha. Sin botones de clasificación.
+Figura del frente de la carta impresa (`.carta`), en proporción 5:7 y radio 12 px. Lleva el degradado de su mazo según The Pin Exception (tokens `--carta-alivio`, `--carta-prevencion` y `--carta-alimentos`, mezclados desde la paleta, con la franja central siempre oscura). Texto papel: la primera parte en Black y desde «puede» en Light; la estrella y «Estela» arriba. Alivio va de rojo a índigo, Prevención de naranjo a índigo y magenta, Alimentos de violeta a índigo y naranjo. En Saberes se agrupan por mazo: nombre a la izquierda, tres cartas a la derecha. En Inicio llevan el nombre del mazo debajo, en Small.
+
+### Organizador de saberes (simulación)
+Solo en Saberes, pedido por Paulina (dic 2026). Muestra el gesto del organizador físico: una fila «Por clasificar» con las nueve cartas en miniatura (`.carta-mini`, la carta en chico, 5:7) y tres cajas separadas, una por categoría («No me sirve», «Quiero probar», «Me sirve»), con fondo hundido y borde de 2 px. Se usa arrastrando, o eligiendo la carta y luego la caja (clic en cualquier parte de la caja, toque o teclado con el botón del título). Con una carta elegida, las cajas se marcan con borde violeta punteado. No guarda nada: «Reiniciar clasificación» y recargar la página devuelven todo al inicio. Sin JavaScript solo se ven el texto y la foto.
+
+### Fotografías
+Un solo marco (`.photo-frame`): 4:3 para las horizontales y 4:5 para las verticales (máximo 440 px), con radio de 12 px. Ninguna foto ocupa todo el ancho: en los encabezados de El sistema, La migraña, Saberes y Acompañar va al lado del título, a media columna, apoyada en el borde derecho. En El sistema y Acompañar, las fotos de cada pieza se apoyan en el borde exterior del contenedor. Los archivos ya vienen aclarados desde los originales, para que todas tengan una luminosidad pareja. Cada pieza usa una foto distinta en Inicio (tarjeta-registro, tarjetas-mazos, cuidado-horizontal, distintivo-solo) y en El sistema (tarjeta-billetera, tarjetas-clasificadas, cuidado-vertical, distintivo-puesto). Los archivos están en `assets/img/`, en 1600 px y en 800 px (`srcset`). Los originales están en `fotos-originales/`, que no se publica.
+
+### Diagrama de las fases de una crisis
+En La migraña, bajo «Más que un dolor de cabeza». Una curva de intensidad en SVG en línea (zonas mezcladas de naranjo y rojo con el fondo, línea roja profunda y números 1 a 4 sobre la curva), y debajo los seis tramos como lista con texto real. En escritorio los tramos se alinean con las zonas de la curva; en celular se apilan. Las fichas de ícono llevan tinta noche.
 
 ### Ilustraciones de piezas
 Tarjeta de registro y dispositivo de cuidado dibujados en SVG en línea (texto en Lato), estáticos, sobre noche. Son ejemplos, no herramientas: el registro y el dispositivo son físicos.
@@ -295,4 +304,4 @@ Fondo noche, texto papel al 90 %, secundario papel al 66 %, bandas hundidas con 
 - **Don't** armar grillas de tarjetas idénticas con ícono, ni métricas gigantes en el hero al estilo SaaS.
 - **Don't** usar fotos de stock de personas tomándose la cabeza, rayos, grietas ni rojos pulsantes para representar la migraña.
 - **Don't** reproducir video o animaciones automáticamente, usar parallax ni carruseles automáticos.
-- **Don't** convertir en digital lo que ya resuelve un componente físico: ni registro del dolor, ni cartas interactivas, ni catálogo de saberes.
+- **Don't** convertir en digital lo que ya resuelve un componente físico: ni registro del dolor, ni cartas interactivas, ni catálogo de saberes. La única excepción es la simulación del organizador en Saberes, que es una demostración y no guarda nada.

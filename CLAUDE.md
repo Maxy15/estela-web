@@ -34,7 +34,6 @@ Si algo de esta guía contradice a esos archivos, pregunta antes de seguir.
 ├── migrana/index.html          Entender la migraña
 ├── saberes/index.html          Saberes (muestra de mazos, comunidad y votación)
 ├── acompanar/index.html        Aprender a acompañar
-├── recursos/index.html         Recursos
 ├── css/
 │   ├── tokens.css              Variables de DESIGN.md (modo claro y baja luz)
 │   ├── base.css                Reset mínimo, tipografía, grilla, utilidades
@@ -43,7 +42,8 @@ Si algo de esta guía contradice a esos archivos, pregunta antes de seguir.
 │   ├── config.js               Configuración del modo prototipo y endpoints
 │   ├── theme-init.js           Aplica la baja estimulación antes de pintar
 │   ├── main.js                 Menú móvil, baja estimulación y pestañas de fases (todas las páginas)
-│   └── comunidad.js            Formulario de aportes y votación (página Saberes)
+│   ├── comunidad.js            Formulario de aportes y votación (página Saberes)
+│   └── clasificar.js           Simulación del organizador de saberes (página Saberes)
 ├── data/
 │   └── comunidad.json          Convocatoria vigente
 ├── apps-script/Code.gs         Recibe aportes y votos en Google Sheets (ver docs/google-sheets.md)
@@ -60,9 +60,11 @@ Si algo de esta guía contradice a esos archivos, pregunta antes de seguir.
 └── CLAUDE.md
 ```
 
-Cada carpeta de página tiene su `index.html`, así la URL queda limpia (`/saberes/`). La cabecera y el pie se repiten en cada HTML: mantenlos idénticos. Si cambias uno, cámbialo en las seis páginas.
+Los enlaces a CSS y JS llevan `?v=AAAAMMDD`: cámbialo en las cinco páginas cada vez que cambies un CSS o JS, para que el navegador no muestre una copia vieja.
 
-El menú es: El sistema · La migraña · Saberes · Acompañar · Recursos, más el interruptor «Baja estimulación».
+Cada carpeta de página tiene su `index.html`, así la URL queda limpia (`/saberes/`). La cabecera y el pie se repiten en cada HTML: mantenlos idénticos. Si cambias uno, cámbialo en las cinco páginas.
+
+El menú es: El sistema · La migraña · Saberes · Acompañar, más el interruptor «Baja estimulación». La página Recursos se eliminó en diciembre de 2026: no enlaces a ella. Las fuentes van como texto bajo cada dato y, si tienen página web, enlazan directo a ella.
 
 ## CSS
 
@@ -82,7 +84,7 @@ El menú es: El sistema · La migraña · Saberes · Acompañar · Recursos, má
 
 ## Imágenes
 
-- Nombres en `assets/img/`: `sistema-completo.jpg`, `tarjeta-registro.jpg`, `cartas-archivador.jpg`, `dispositivo-cuidado.jpg`, `distintivo.jpg`, y `edicion-[nombre].jpg` para los mazos.
+- Fotos oficiales en `assets/img/`, cada una en 1600 px y en 800 px (`-800.jpg`, para `srcset`): `sistema-completo`, `tarjeta-registro`, `tarjeta-billetera`, `tarjetas-mazos`, `tarjetas-clasificadas`, `cuidado-horizontal`, `cuidado-vertical`, `distintivo-solo` y `distintivo-puesto`. Los originales están en `fotos-originales/` (ignorada por git). Las fotos verticales ya vienen giradas, sin la orientación EXIF. Se muestran con `.photo-frame` (ver «Fotografías» en `DESIGN.md`): nunca a todo el ancho. Ya vienen aclaradas desde los originales (ajuste de gamma por foto); si llega una foto nueva, aclárala igual en vez de usar un filtro CSS.
 - Si una foto aún no existe, usa un recuadro con la proporción final (4:3 para las piezas, como en los wireframes), fondo `--slot` y el texto "Foto pendiente: [nombre]". No uses fotos de stock ni imágenes generadas.
 - `assets/img/cielo.svg` es la ilustración del hero (cielo con la estrella y su estela), dibujada con la paleta.
 - Todas las imágenes llevan `alt` (desde `contenido.md`), `width` y `height`, y `loading="lazy"` salvo la del hero.
@@ -112,7 +114,7 @@ Un JSON no se puede leer con `fetch` abriendo el HTML directo desde el disco: pr
 
 ## Reglas que no se negocian
 
-1. **Lo físico primero.** No agregues funcionalidades que reemplacen un componente físico: nada de registro digital del dolor, cartas interactivas o clasificables, catálogo completo de saberes ni versión digital del dispositivo. La tarjeta y el dispositivo se muestran como ilustraciones estáticas; Saberes muestra solo tres cartas por mazo. Si se te ocurre algo nuevo, aplica la regla de diseño de `docs/planificacion.md` y pregunta.
+1. **Lo físico primero.** No agregues funcionalidades que reemplacen un componente físico: nada de registro digital del dolor, cartas interactivas o clasificables, catálogo completo de saberes ni versión digital del dispositivo. La tarjeta y el dispositivo se muestran como ilustraciones estáticas; Saberes muestra solo tres cartas por mazo. **Excepción acordada con Paulina (dic 2026):** la simulación del organizador en Saberes («Clasifica tus cartas»). Es una demostración con las nueve cartas de muestra y no guarda nada; no la amplíes a un organizador personal. Si se te ocurre algo nuevo, aplica la regla de diseño de `docs/planificacion.md` y pregunta.
 2. **Sin redes sociales ni gamificación.** Sin cuentas, perfiles, comentarios, "me gusta", notificaciones, rachas ni puntos.
 3. **Baja estimulación.** Sin blanco puro, sin degradados ni brillos en la estructura de la página (en especial con el violeta; solo se permiten dentro de figuras de objetos como el pin, ver `DESIGN.md`), sin sombras, sin parallax, sin carruseles ni video en reproducción automática. Nada parpadea.
 4. **Una acción principal por página**, con el botón primario.

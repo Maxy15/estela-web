@@ -7,7 +7,7 @@ Versión de diciembre de 2026, reescrita a partir del feedback de Paulina: estru
 **Marcas en el texto**
 - `[PENDIENTE: …]` falta información que solo tiene el equipo de Estela. En la web se muestra como texto provisorio visible, nunca se inventa.
 - `[REVISAR]` es un borrador que conviene confirmar.
-- Cada dato lleva su fuente debajo, en texto pequeño, con enlace a Recursos › Fuentes.
+- Cada dato lleva su fuente debajo, en texto pequeño. Si la fuente tiene página web, el nombre enlaza a ella; si no, va como texto.
 
 **Voz:** frases cortas y concretas, de tú, en español de Chile. Nombrar cosas reales (la tarjeta, la burbuja, la puerta, el velador) en vez de conceptos. Sin promesas, sin dramatizar, sin «no es X, es Y».
 
@@ -16,7 +16,8 @@ Versión de diciembre de 2026, reescrita a partir del feedback de Paulina: estru
 ## Elementos globales
 
 ### Menú
-Estela (logo, va al inicio) · El sistema · La migraña · Saberes · Acompañar · Recursos
+Estela (logo, va al inicio) · El sistema · La migraña · Saberes · Acompañar
+(La página Recursos se eliminó en diciembre de 2026.)
 Interruptor: **Baja estimulación** (fondo noche y nada se mueve; se recuerda en el navegador).
 
 ### Pie de página
@@ -26,9 +27,9 @@ Interruptor: **Baja estimulación** (fondo noche y nada se mueve; se recuerda en
 Proyecto de título, Escuela de Diseño UC, 2026.
 Contacto: paulina.tobar@uc.cl
 
-**Navegación** (en vertical): El sistema · La migraña · Saberes · Acompañar · Recursos
+**Navegación** (en vertical): El sistema · La migraña · Saberes · Acompañar
 
-Sin fuentes en el pie: viven en Recursos.
+Sin fuentes en el pie: van bajo cada dato.
 
 ---
 
@@ -42,6 +43,7 @@ Sin fuentes en el pie: viven en Recursos.
 **Imagen:** ilustración del cielo con la estrella de Estela y su estela (decorativa).
 
 ### Cuatro gestos, un sistema
+En celular, la foto del sistema y las cuatro piezas van en bandas de fondo distinto; en escritorio se leen como una sola sección.
 **Texto:** Estela se usa antes, durante y alrededor de la crisis.
 Cada pieza: foto, eje, nombre, una línea y «Ver pieza →» a `/sistema#eje`.
 - **Reconocer · Tarjeta de registro.** Una presión por día marca la intensidad y el medicamento.
@@ -54,8 +56,8 @@ Las cuatro cifras (ver «Cifras») y el botón **Conocer la migraña** → `/mig
 
 ### Saberes compartidos
 **Texto:** Lo que las personas con migraña aprenden viviéndola y se pasan entre ellas.
-Tres cartas: Frío en la nuca o la frente · Lentes oscuros a mano · Un kit listo.
-**Botón:** Ver todos los saberes → `/saberes`
+Seis cartas en una fila, dos por mazo, con el diseño de la carta impresa y el nombre del mazo debajo: Aplicar frío en la frente puede aliviar la presión (Alivio) · Evitar saltarse comidas puede disminuir algunas crisis (Prevención) · Beber agua en sorbos pequeños puede resultar más tolerable (Alimentos) · Meter los pies en agua caliente puede dar alivio (Alivio) · Recibir luz natural por la mañana puede regular el sueño (Prevención) · Tomar té matcha puede reconfortar (Alimentos).
+**Botón:** Ver más saberes → `/saberes`
 
 ### Cierre
 **Título:** Comparte lo que te ha servido
@@ -85,7 +87,7 @@ Una presión por día marca la intensidad y el medicamento.
 1. **Antes de la crisis.** Escribe en la tarjeta los nombres de tus medicamentos y la fecha.
 2. **Durante la crisis.** Presiona la burbuja de la intensidad y la del medicamento que tomaste.
 3. **Después de la crisis.** Traspasa lo que marcaste en la tarjeta semanal a la tarjeta de registro mensual.
-**Botón (principal):** Descargar tarjeta imprimible → `/recursos#descargables`
+(Sin botón de descarga: Recursos se eliminó. La acción principal de la página es «Ver una muestra de las cartas».)
 
 ### Compartir · Archivo de saberes
 Cartas de saberes entre pares, que cada persona clasifica a su manera.
@@ -103,7 +105,7 @@ Discos que giran para mostrar cuánto duele y qué necesitas.
 
 ### Pertenecer · Distintivo
 Una estrella para reconocerse entre pares sin decirlo.
-Imagen provisoria: el pin del distintivo (círculo con la estrella violeta), hasta que exista la foto.
+Foto: distintivo-puesto (el pin en la correa de una bolsa de tela).
 1. **Antes de la crisis.** Pon el distintivo en el lugar que quieras.
 (Durante y después: sin instrucciones.)
 
@@ -112,19 +114,28 @@ Imagen provisoria: el pin del distintivo (círculo con la estrella violeta), has
 ## 2. La migraña
 
 **Título:** La migraña
+Foto junto al título: tarjeta-registro.
 **Entradilla:** Una enfermedad neurológica crónica y cíclica que se vive con todo el cuerpo, aunque no se vea.
 
 ### Más que un dolor de cabeza
 La migraña es una enfermedad neurológica crónica y cíclica. Sus crisis traen dolor de cabeza junto a náuseas y una sensibilidad intensa a la luz, al sonido y a los olores. Una sola crisis puede durar horas o días.
 Como no deja marcas visibles, al entorno le cuesta reconocerla. Por eso tiende a minimizarse, y quien la vive termina explicando una y otra vez algo que se siente con todo el cuerpo.
-**Imagen:** [PENDIENTE: imagen de las fases de una crisis, la envía Paulina]
+**Diagrama** (de `assets/fases-crisis.svg`, redibujado con la paleta y con texto real): Una crisis empieza antes del dolor y termina después de él.
+- Entre crisis · Días sin dolor · **40 %** presenta síntomas en días sin dolor.
+- 1 · Pródromo · Hasta 48 h antes del dolor · Fatiga, bostezos o dificultad para concentrarse.
+- 2 · Aura · 15 a 45 minutos · Alteración visual o sensorial. La vive cerca de un tercio de las personas.
+- 3 · Cefalea · 4 a 72 horas · Dolor agudo y pulsátil, de intensidad moderada a severa.
+- 4 · Postdromo · Varios días · La “resaca” de la migraña: fatiga o niebla mental.
+- Entre crisis · Días sin dolor · Miedo a la próxima crisis o cefalalgiafobia.
+Sin fuente visible, a pedido del equipo. [REVISAR: el 40 % y «un tercio» no tienen fuente publicada]
 
 ### Las fases de una crisis
-Toca cada fase para ver qué ocurre. No todas las personas viven las cuatro, y la duración cambia de una crisis a otra.
-- **Pródromo** · Horas o días antes. Señales previas, como cansancio, bostezos, cambios de ánimo, rigidez de cuello o antojos. Reconocerlas permite prepararse.
-- **Aura** · Minutos. Alteraciones visuales o sensoriales temporales, como destellos, zigzags, puntos ciegos u hormigueo. Solo algunas personas la tienen.
-- **Cefalea** · De horas a días. El dolor principal, a menudo pulsátil y de un lado, con náuseas y sensibilidad a la luz, al sonido y a los olores. Moverse lo empeora.
-- **Postdromo** · Hasta uno o dos días. La recuperación. Cansancio, dificultad para concentrarse y sensación de resaca. La crisis también se vive después del dolor.
+No todas las personas viven las cuatro, y la duración cambia de una crisis a otra.
+Cuatro tarjetas, una por fase, con su ficha de color del diagrama. Cada una dice qué puede pasar y, bajo «Con Estela», la pieza que acompaña esa fase (texto tomado de «Cómo se usa» en El sistema) y un enlace «Ver pieza».
+- **Pródromo.** Señales previas, como cansancio, bostezos, cambios de ánimo, rigidez de cuello o antojos. Reconocerlas permite prepararse. · Con Estela: Archivo de saberes. Si quieres, prueba un saber de la categoría «Quiero probar».
+- **Aura.** Alteraciones visuales o sensoriales temporales, como destellos, zigzags, puntos ciegos u hormigueo. Solo algunas personas la tienen. · Con Estela: Dispositivo de cuidado. Deja a la vista el mensaje que necesitas y cuelga el dispositivo en la puerta o en el lugar que elegiste.
+- **Cefalea.** El dolor principal, a menudo pulsátil y de un lado, con náuseas y sensibilidad a la luz, al sonido y a los olores. Moverse lo empeora. · Con Estela: Tarjeta de registro. Presiona la burbuja de la intensidad y la del medicamento que tomaste.
+- **Postdromo.** La recuperación. Cansancio, dificultad para concentrarse y sensación de resaca. La crisis también se vive después del dolor. · Con Estela: Archivo de saberes. Clasifica las cartas según te sirvieron o no durante la crisis.
 *Fuente: The Migraine Trust, Stages of a migraine attack*
 
 ### Afecta mucho más que la cabeza
@@ -137,62 +148,62 @@ Anotar cada crisis ayuda a ver patrones que la memoria no retiene. Pero registra
 - **54 %** quiere registrar sus crisis · **10 %** lo hace de manera constante
 *Fuente: Encuesta exploratoria de Estela, personas con migraña frecuente (n = 151)*
 
-**Por qué vale la pena**
+**Ilustración estática** de la tarjeta (ejemplo de una semana). Filas: Fuerte, Media y Leve con la estrella de Estela (rojo de cefalea, color de postdromo y beige de pródromo); Medicamento 1 con un rombo violeta y Medicamento 2 con un cuadrado naranjo, ambos de puntas redondeadas. Lo no registrado va en oscuro. Ejemplo: lunes fuerte con medicamento 1, miércoles media con medicamento 2, viernes leve. Resumen: 3 días con migraña · 1 fuerte · 1 media · 1 leve. Pie: La tarjeta es física: una presión por día, sin pantallas en plena crisis.
+**Botón (principal):** Conocer la tarjeta de registro → `/sistema#reconocer`
+
+### Por qué vale la pena
+Sección aparte, después de «Registrar para reconocerse». Las tres razones van en tarjetas, en fila de tres.
 - **Reconocer patrones.** Ver cuándo aparecen las crisis, qué las acompaña y cómo responde cada una al tratamiento.
 - **Llegar a la consulta con algo concreto.** Frecuencia, intensidad y medicamento en vez de un “creo que fueron varias”.
 - **Validar el propio dolor.** Lo que queda anotado deja de depender de que alguien más lo crea.
-
-Las tres razones van en tarjetas, en fila de tres bajo la tarjeta de registro.
-
-**Ilustración estática** de la tarjeta (ejemplo de una semana). Pie: La tarjeta es física: una presión por día, sin pantallas en plena crisis.
-**Botón (principal):** Descargar la tarjeta de registro → `/recursos#descargables`
 
 ---
 
 ## 3. Saberes
 
 **Título:** Saberes compartidos
-**Entradilla:** Lo que a una persona le sirve no siempre le sirve a otra. Aquí ves una muestra de cada mazo; las cartas completas se viven en el archivo de saberes.
+**Entradilla:** Lo que a una persona le sirve no siempre le sirve a otra.
+Foto junto al título: tarjetas-mazos.
 
 ### Una muestra de cada mazo
-Tres cartas por familia, tal como aparecen en el archivo. Sin botones de clasificación: eso se hace con el archivador físico.
+Tres cartas por familia de saberes
+
+Cada carta se dibuja como la carta impresa: degradado del mazo, estrella y «Estela» arriba, la primera parte en Black y desde «puede» en Light.
 
 **Alivio**
-- **Frío en la nuca o la frente.** Una compresa fría o hielo envuelto en un paño. Hay quienes prefieren la nuca, otras la frente o las sienes. Vale la pena probar dónde se siente mejor.
-- **Oscuridad total.** Cortinas cerradas o un antifaz apenas empieza el dolor. Para muchas personas es lo primero que hacen.
-- **Tomar agua temprano.** Un vaso de agua con las primeras señales. Tener una botella siempre a mano ayuda a no olvidarlo.
+- Meter los pies en agua caliente puede dar alivio
+- Aplicar frío en la frente puede aliviar la presión
+- Presionar suavemente la ceja puede aliviar el dolor local
 
-**Sentidos**
-- **Lentes oscuros a mano.** También en interiores con luz blanca o fluorescente, que suele ser la más difícil de tolerar.
-- **Bajar el ruido.** Tapones o audífonos con cancelación de ruido en la cartera, para el metro, la oficina o una reunión familiar.
-- **Cuidado con los olores.** Perfumes, cloro o comida fuerte pueden empeorar una crisis. Está bien pedir que no se usen cerca.
+**Prevención**
+- Mantener un consumo estable de cafeína puede servir
+- Recibir luz natural por la mañana puede regular el sueño
+- Evitar saltarse comidas puede disminuir algunas crisis
 
-**Alimentación** [PENDIENTE: tercera carta]
-- **No saltarse comidas.** Llevar siempre algo para comer. Pasar muchas horas sin comer aparece una y otra vez como gatillante.
-- **Anotar antes de culpar.** Si sospechas de un alimento, anótalo un tiempo antes de eliminarlo. A veces la coincidencia no se repite.
-
-**Preparación**
-- **Un kit listo.** Remedio, agua, antifaz y algo frío en un mismo lugar, para no tener que buscarlos en plena crisis.
-- **Dormir parecido todos los días.** Acostarse y despertar a horas similares, también el fin de semana. Los cambios bruscos de sueño suelen pasar la cuenta.
-- **Conocer tus señales.** Bostezos, cuello tenso, antojos o cansancio pueden avisar antes. Reconocerlas da tiempo para prepararse.
-
-**Vida diaria** [PENDIENTE: tercera carta]
-- **Pantallas más suaves.** Bajar el brillo, usar modo oscuro y alejar la pantalla. Pequeños ajustes que suman en la jornada.
-- **Avisar fuera de la crisis.** Contar en el trabajo o en la universidad cómo te afecta cuando estás bien, para no tener que explicarlo con dolor.
-
-**Cuidado** [PENDIENTE: tercera carta]
-- **Acordar antes qué necesitas.** Conversar con quien vives qué hacer durante una crisis. Así nadie tiene que adivinar.
-- **Pedir cosas concretas.** “Tráeme agua” o “apaga la luz” es más fácil de cumplir que un “ayúdame”. A quien acompaña también le da un rol.
+**Alimentos**
+- Beber agua en sorbos pequeños puede resultar más tolerable
+- Tomar té matcha puede reconfortar
+- Tomar electrolitos puede ayudar durante una crisis
 
 **Nota:** Los saberes vienen del co-diseño de Estela y de la encuesta de saberes compartidos. Son experiencias entre pares, no indicaciones médicas.
 **Botón:** Ir al sistema → `/sistema#compartir`
+
+### Clasifica tus cartas (`id="clasificar"`)
+Pedido por Paulina (dic 2026): simulación del organizador físico. No guarda nada.
+Después de una crisis, cada carta vuelve al organizador según cómo te fue con ella: «No me sirve», «Quiero probar» o «Me sirve».
+Foto: tarjetas-clasificadas.
+**Pruébalo con las cartas de muestra**
+Arrastra una carta a una sección. También puedes tocarla o seleccionarla y después elegir la sección. Es solo una muestra: no se guarda nada.
+Una fila «Por clasificar» y tres cajas separadas: No me sirve · Quiero probar · Me sirve (cada una con su número de cartas; vacía dice «Arrastra cartas aquí»).
+**Botón:** Reiniciar clasificación
+Mensajes para lector de pantalla: «Elegiste «[carta]». Ahora elige una sección.» · «[carta]» quedó en [sección]. · «Primero elige una carta.» · «Soltaste la carta sin moverla.» · «Las cartas volvieron a «Por clasificar».»
 
 ### Comunidad (`id="comunidad"`)
 Encontrarse con alguien que describe el mismo dolor confirma que lo vivido es real. Aquí puedes dejar un saber o unas palabras para quien recién empieza a convivir con la migraña.
 
 **Formulario** (sin publicaciones a la vista: nada de feed)
 1. **Quiero compartir:** Un saber · Unas palabras
-2. **Familia** (solo si es un saber): Alivio · Sentidos · Alimentación · Preparación · Vida diaria · Cuidado · No lo tengo claro
+2. **Familia** (solo si es un saber): Alivio · Prevención · Alimentos · No lo tengo claro
 3. **Lo que me ha servido** (o, si son palabras: **Unas palabras para quien está empezando**). Obligatorio, máximo 280 caracteres, contador «0 / 280».
    Ejemplos en el campo: «Por ejemplo, qué haces cuando sientes que viene una crisis» / «Lo que te habría gustado escuchar al principio»
 4. **Firma (opcional).** Ayuda: Tu nombre de pila, si quieres que aparezca en la carta. Vacío = anónimo.
@@ -217,6 +228,7 @@ Opciones desde `data/comunidad.json`. **Botón:** Enviar mi elección
 ## 4. Acompañar
 
 **Título:** Acompañar
+Foto junto al título: cuidado-horizontal.
 **Entradilla:** Una guía para quienes están cerca de una persona con migraña: pareja, familia, amistades, colegas.
 
 ### Antes, durante y después
@@ -237,12 +249,12 @@ Acompañar no es resolver. Es creerle, preguntar qué necesita y respetar la res
 ### Lo que te dice el dispositivo (`id="dispositivo"`)
 Ilustración estática del disco (intensidad 6, «Necesito silencio»).
 Se prepara cuando no hay crisis y se deja en la puerta o el velador. Durante el dolor basta con girarlo para que sepas cuánto duele, del 1 al 10, y qué necesita, sin tener que explicarlo.
-Tu parte es leer la señal y responder. Estos son los mensajes del disco:
+Tu misión es leer la señal y responder con lo que la persona migrañosa necesite. Estos son algunos de los mensajes que se pueden utilizar:
 Necesito silencio · No prendas la luz · Quédate conmigo · Necesito estar sola · Puedes entrar en silencio · Tráeme agua · Tráeme hielo · Ayúdame con mi remedio · Ayúdame a cancelar algo · Necesito comer algo · Llévame al médico
 [REVISAR: confirmar que la escala 1–10 y los once mensajes son los del dispositivo final]
 
 ### Si ves este distintivo
-Imagen provisoria: el pin del distintivo (círculo con la estrella violeta), hasta que exista la foto.
+Foto: distintivo-puesto (el pin en la correa de una bolsa de tela).
 Quien lleva la estrella de Estela vive con migraña. No significa que necesite ayuda en ese momento ni que quiera hablar del tema. Significa que su experiencia existe y que hay otras personas que la reconocen.
 
 ### Cuándo buscar atención urgente
@@ -255,47 +267,8 @@ Llama al SAMU 131 o ve a un servicio de urgencia si aparece:
 - Síntomas nuevos o distintos a sus crisis habituales.
 *Fuentes: MedlinePlus; University Hospitals Sussex NHS*
 
-### Lleva la guía contigo
-Una versión imprimible para dejar en la casa o compartir en el trabajo.
-**Botón:** Descargar guía en PDF [PENDIENTE: PDF de la guía para acompañar]
-
 ---
 
 ## 5. Recursos
 
-**Título:** Recursos
-**Entradilla:** Material para descargar, fuentes de la información y contacto.
-
-### Descargables (`id="descargables"`)
-Las cartas no se descargan: Estela se vive con los objetos en la mano.
-- **Tarjeta de registro mensual.** PDF imprimible. Reúne lo que marcaste en las tarjetas semanales del mes.
-- **Guía de armado del organizador de cartas.** PDF imprimible para armar el archivo de saberes.
-- **Guía de armado del dispositivo de cuidado.** PDF imprimible para armar el dispositivo y ordenar sus mensajes.
-- **Guía para acompañar.** PDF imprimible para el entorno.
-[PENDIENTE: los cuatro PDF y sus vistas previas. Mientras no existan, el botón dice «Disponible pronto».]
-
-### Fuentes (`id="fuentes"`)
-**Sobre la migraña**
-- Ashina, M. et al. (2021). *The Lancet*.
-- GBD 2023 Headache Collaborators (2025). *The Lancet Neurology*.
-- Lisicki, M. et al. (2026). Estudio AMIGOS. *Cephalalgia*. [PENDIENTE: completar la referencia como en la memoria]
-- Casas-Limón, J. et al. (2024). *Journal of Clinical Medicine*.
-- Fundación Club de la Migraña (2025). Encuesta anual (n = 2.231).
-- Estela (2026). Encuesta exploratoria a personas con migraña frecuente (n = 151).
-- The Migraine Trust. *Stages of a migraine attack*. https://migrainetrust.org/understand-migraine/stages-of-a-migraine-attack/
-
-**Sobre cómo acompañar**
-- HealthyWomen. *How to support a loved one with a migraine*. https://www.healthywomen.org/condition/how-to-support-a-loved-one-with-a-migraine
-- The Migraine Trust. *Q&A: How to help a family member or friend with migraine*. https://migrainetrust.org/?p=1351
-- MedlinePlus. *Headaches: danger signs*. https://medlineplus.gov/ency/patientinstructions/000424.htm
-- University Hospitals Sussex NHS Foundation Trust. *Headaches: Emergency Department leaflet*. https://www.uhsussex.nhs.uk/resources/headaches-emergency-department-leaflet/
-
-**Organizaciones de apoyo**
-- Fundación Club de la Migraña (Chile). Comunidad de personas con migraña. [PENDIENTE: enlace]
-- Asociación de Cefalea y Algias Craneofaciales de Chile (ACEFALCh). Profesionales de la salud. [PENDIENTE: enlace]
-- The Migraine Trust (Reino Unido, en inglés). migrainetrust.org
-- American Migraine Foundation (Estados Unidos, en inglés). americanmigrainefoundation.org
-
-### Contacto
-Proyecto de título de Paulina Tobar, Escuela de Diseño UC.
-paulina.tobar@uc.cl
+Eliminada en diciembre de 2026. Las fuentes van bajo cada dato; los descargables quedan para más adelante.

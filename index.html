@@ -8,17 +8,17 @@
 <meta name="description" content="Estela es un sistema para reconocer, compartir y cuidar la experiencia de la migraña.">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <link rel="preload" href="assets/fonts/Lato-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/tokens.css">
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/components.css">
-<script src="js/theme-init.js"></script>
+<link rel="stylesheet" href="css/tokens.css?v=20261215h">
+<link rel="stylesheet" href="css/base.css?v=20261215h">
+<link rel="stylesheet" href="css/components.css?v=20261215h">
+<script src="js/theme-init.js?v=20261215h"></script>
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
 <header class="site-header">
   <div class="container site-header__bar">
     <a class="brand" href="index.html" aria-current="page"><svg class="brand__logo" viewBox="0 0 1000 1000" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela<span class="visually-hidden">, inicio</span></span></a>
-    <nav aria-label="Principal"><ul class="nav-list"><li><a href="sistema/index.html">El sistema</a></li><li><a href="migrana/index.html">La migraña</a></li><li><a href="saberes/index.html">Saberes</a></li><li><a href="acompanar/index.html">Acompañar</a></li><li><a href="recursos/index.html">Recursos</a></li></ul></nav>
+    <nav aria-label="Principal"><ul class="nav-list"><li><a href="sistema/index.html">El sistema</a></li><li><a href="migrana/index.html">La migraña</a></li><li><a href="saberes/index.html">Saberes</a></li><li><a href="acompanar/index.html">Acompañar</a></li></ul></nav>
     <button class="stim-toggle" type="button" data-theme-toggle aria-pressed="false"><span class="stim-toggle__switch" aria-hidden="true"></span>Baja estimulación</button>
     <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu"><span class="visually-hidden">Abrir menú</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </div>
@@ -28,7 +28,7 @@
     <a class="brand" href="index.html"><svg class="brand__logo" viewBox="0 0 1000 1000" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela<span class="visually-hidden">, inicio</span></span></a>
     <button class="menu-toggle" type="button" data-menu-close><span class="visually-hidden">Cerrar menú</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
   </div>
-  <nav class="mobile-menu__nav" aria-label="Principal, móvil"><a href="sistema/index.html">El sistema</a><a href="migrana/index.html">La migraña</a><a href="saberes/index.html">Saberes</a><a href="acompanar/index.html">Acompañar</a><a href="recursos/index.html">Recursos</a></nav>
+  <nav class="mobile-menu__nav" aria-label="Principal, móvil"><a href="sistema/index.html">El sistema</a><a href="migrana/index.html">La migraña</a><a href="saberes/index.html">Saberes</a><a href="acompanar/index.html">Acompañar</a></nav>
   <div class="mobile-menu__tools"><button class="stim-toggle" type="button" data-theme-toggle aria-pressed="false"><span class="stim-toggle__switch" aria-hidden="true"></span>Baja estimulación</button></div>
 </div>
 <main id="contenido">
@@ -46,36 +46,45 @@
   <div class="hero__art"><img src="assets/img/cielo.svg" alt="" width="720" height="560"></div>
 </div>
 
-<section class="band band--sunk" aria-labelledby="h-gestos">
+<section class="band band--sunk band--gestos" aria-labelledby="h-gestos">
   <div class="container">
-    <div class="section-head">
-      <h2 class="headline" id="h-gestos">Cuatro gestos, un sistema</h2>
-      <p>Estela se usa antes, durante y alrededor de la crisis.</p>
+    <div class="intro-split">
+      <div class="section-head">
+        <h2 class="headline" id="h-gestos">Cuatro gestos, un sistema</h2>
+        <p>Estela se usa antes, durante y alrededor de la crisis.</p>
+      </div>
+      <img class="photo-frame" src="assets/img/sistema-completo.jpg" srcset="assets/img/sistema-completo-800.jpg 800w, assets/img/sistema-completo.jpg 1600w" sizes="(min-width: 960px) 45vw, 100vw" alt="El sistema Estela sobre un velador: el dispositivo de cuidado, el organizador con cartas de saberes, la tarjeta de registro, el distintivo y dos mazos, junto a un vaso de agua y un blíster de remedios." width="1600" height="1060" loading="lazy">
     </div>
+  </div>
+</section>
+
+<section class="band band--sunk band--piezas" aria-labelledby="h-piezas">
+  <div class="container">
+    <h2 class="visually-hidden" id="h-piezas">Las cuatro piezas</h2>
     <div class="pieces">
       <article class="piece">
-        <div class="photo-slot photo-slot--4x3" role="img" aria-label="Foto pendiente: Tarjeta de registro">Foto pendiente: tarjeta-registro</div>
+        <img class="photo-frame" src="assets/img/tarjeta-registro.jpg" srcset="assets/img/tarjeta-registro-800.jpg 800w, assets/img/tarjeta-registro.jpg 1600w" sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" alt="Una persona sostiene la tarjeta de registro y presiona una de sus burbujas para marcar la crisis del día." width="1600" height="1060" loading="lazy">
         <span class="axis-mark"><svg class="axis-icon" viewBox="0 0 1000 1000" aria-hidden="true" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg>Reconocer</span>
         <h3 class="title">Tarjeta de registro</h3>
         <p>Una presión por día marca la intensidad y el medicamento.</p>
         <a class="link-arrow" href="sistema/index.html#reconocer">Ver pieza<span class="visually-hidden">: Tarjeta de registro</span></a>
       </article>
       <article class="piece">
-        <div class="photo-slot photo-slot--4x3" role="img" aria-label="Foto pendiente: Archivo de saberes">Foto pendiente: cartas-archivador</div>
+        <img class="photo-frame" src="assets/img/tarjetas-mazos.jpg" srcset="assets/img/tarjetas-mazos-800.jpg 800w, assets/img/tarjetas-mazos.jpg 1600w" sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" alt="Tres mazos de cartas de saberes abiertos en abanico sobre una mesa, con sus degradados de rojo, naranjo, violeta y azul noche." width="1600" height="1060" loading="lazy">
         <span class="axis-mark"><svg class="axis-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M24 24 8 12.5M24 24 39.5 8.5M24 24 10 39M24 24 42 34.5"/></g><g fill="currentColor"><circle cx="24" cy="24" r="6.4"/><circle cx="8" cy="12.5" r="4.4"/><circle cx="39.5" cy="8.5" r="4.4"/><circle cx="10" cy="39" r="4.4"/><circle cx="42" cy="34.5" r="4.4"/></g></svg>Compartir</span>
         <h3 class="title">Archivo de saberes</h3>
         <p>Cartas de saberes entre pares, que cada persona clasifica a su manera.</p>
         <a class="link-arrow" href="sistema/index.html#compartir">Ver pieza<span class="visually-hidden">: Archivo de saberes</span></a>
       </article>
       <article class="piece">
-        <div class="photo-slot photo-slot--4x3" role="img" aria-label="Foto pendiente: Dispositivo de cuidado">Foto pendiente: dispositivo-cuidado</div>
+        <img class="photo-frame" src="assets/img/cuidado-horizontal.jpg" srcset="assets/img/cuidado-horizontal-800.jpg 800w, assets/img/cuidado-horizontal.jpg 1600w" sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" alt="Una mano gira el dispositivo de cuidado colgado en la pared: marca intensidad 6 y los mensajes «Tráeme hielo» y «Necesito compañía»." width="1600" height="1060" loading="lazy">
         <span class="axis-mark"><svg class="axis-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="20.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="24" cy="24" r="5" fill="currentColor"/></svg>Cuidar</span>
         <h3 class="title">Dispositivo de cuidado</h3>
         <p>Discos que giran para mostrar cuánto duele y qué necesitas.</p>
         <a class="link-arrow" href="sistema/index.html#cuidar">Ver pieza<span class="visually-hidden">: Dispositivo de cuidado</span></a>
       </article>
       <article class="piece">
-        <img class="photo-cover" src="assets/img/distintivo.jpeg" alt="Distintivo de Estela: un pin metálico redondo con la estrella clara sobre un degradado de azul, violeta y rojo." width="960" height="1280" loading="lazy">
+        <img class="photo-frame" src="assets/img/distintivo-solo.jpg" srcset="assets/img/distintivo-solo-800.jpg 800w, assets/img/distintivo-solo.jpg 1600w" sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" alt="Distintivo de Estela: un pin metálico redondo con la estrella clara sobre un degradado de rojo, violeta y azul, sostenido entre dos dedos." width="1600" height="1060" loading="lazy">
         <span class="axis-mark"><svg class="axis-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="3.4 4.45"/><circle cx="24" cy="24" r="7.5" fill="currentColor"/></svg>Pertenecer</span>
         <h3 class="title">Distintivo</h3>
         <p>Una estrella para reconocerse entre pares sin decirlo.</p>
@@ -90,7 +99,7 @@
     <div class="section-head">
       <h2 class="headline" id="h-mas">Más que un dolor de cabeza</h2>
     </div>
-    <div class="stats"><div class="stat-item"><p class="stat">+1.000 M</p><p class="stat-item__label">personas viven con migraña en el mundo.</p><p class="fuente">Fuente: <a href="recursos/index.html#fuentes">Ashina et al., 2021</a></p></div><div class="stat-item"><p class="stat">10,4 %</p><p class="stat-item__label">de la población en Chile, más de dos millones de personas.</p><p class="fuente">Fuente: <a href="recursos/index.html#fuentes">Lisicki et al., 2026</a></p></div><div class="stat-item"><p class="stat">3 de 4</p><p class="stat-item__label">personas con migraña son mujeres.</p><p class="fuente">Fuente: <a href="recursos/index.html#fuentes">Casas-Limón et al., 2024</a></p></div><div class="stat-item"><p class="stat">8va</p><p class="stat-item__label">causa de años vividos con discapacidad en el mundo.</p><p class="fuente">Fuente: <a href="recursos/index.html#fuentes">GBD 2023 Headache Collaborators, 2025</a></p></div></div>
+    <div class="stats"><div class="stat-item"><p class="stat">+1.000 M</p><p class="stat-item__label">personas viven con migraña en el mundo.</p><p class="fuente">Fuente: Ashina et al., 2021</p></div><div class="stat-item"><p class="stat">10,4 %</p><p class="stat-item__label">de la población en Chile, más de dos millones de personas.</p><p class="fuente">Fuente: Lisicki et al., 2026</p></div><div class="stat-item"><p class="stat">3 de 4</p><p class="stat-item__label">personas con migraña son mujeres.</p><p class="fuente">Fuente: Casas-Limón et al., 2024</p></div><div class="stat-item"><p class="stat">8va</p><p class="stat-item__label">causa de años vividos con discapacidad en el mundo.</p><p class="fuente">Fuente: GBD 2023 Headache Collaborators, 2025</p></div></div>
     <div class="actions"><a class="btn" href="migrana/index.html">Conocer la migraña</a></div>
   </div>
 </section>
@@ -101,8 +110,8 @@
       <h2 class="headline" id="h-saberes">Saberes compartidos</h2>
       <p>Lo que las personas con migraña aprenden viviéndola y se pasan entre ellas.</p>
     </div>
-    <div class="saber-grid"><article class="saber"><p class="saber__fam">Alivio</p><h3>Frío en la nuca o la frente</h3><p>Una compresa fría o hielo envuelto en un paño. Hay quienes prefieren la nuca, otras la frente o las sienes. Vale la pena probar dónde se siente mejor.</p></article><article class="saber"><p class="saber__fam">Sentidos</p><h3>Lentes oscuros a mano</h3><p>También en interiores con luz blanca o fluorescente, que suele ser la más difícil de tolerar.</p></article><article class="saber"><p class="saber__fam">Preparación</p><h3>Un kit listo</h3><p>Remedio, agua, antifaz y algo frío en un mismo lugar, para no tener que buscarlos en plena crisis.</p></article></div>
-    <div class="actions"><a class="btn" href="saberes/index.html">Ver todos los saberes</a></div>
+    <ul class="cartas cartas--fila"><li><article class="carta carta--alivio"><div class="carta__top" aria-hidden="true"><svg class="carta__star" viewBox="0 0 1000 1000" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela</span></div><p class="carta__texto"><strong>Aplicar frío en la frente</strong> <span>puede aliviar la presión</span></p></article><p class="carta-fam">Alivio</p></li><li><article class="carta carta--prevencion"><div class="carta__top" aria-hidden="true"><svg class="carta__star" viewBox="0 0 1000 1000" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela</span></div><p class="carta__texto"><strong>Evitar saltarse comidas</strong> <span>puede disminuir algunas crisis</span></p></article><p class="carta-fam">Prevención</p></li><li><article class="carta carta--alimentos"><div class="carta__top" aria-hidden="true"><svg class="carta__star" viewBox="0 0 1000 1000" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela</span></div><p class="carta__texto"><strong>Beber agua en sorbos pequeños</strong> <span>puede resultar más tolerable</span></p></article><p class="carta-fam">Alimentos</p></li><li><article class="carta carta--alivio"><div class="carta__top" aria-hidden="true"><svg class="carta__star" viewBox="0 0 1000 1000" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela</span></div><p class="carta__texto"><strong>Meter los pies en agua caliente</strong> <span>puede dar alivio</span></p></article><p class="carta-fam">Alivio</p></li><li><article class="carta carta--prevencion"><div class="carta__top" aria-hidden="true"><svg class="carta__star" viewBox="0 0 1000 1000" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela</span></div><p class="carta__texto"><strong>Recibir luz natural por la mañana</strong> <span>puede regular el sueño</span></p></article><p class="carta-fam">Prevención</p></li><li><article class="carta carta--alimentos"><div class="carta__top" aria-hidden="true"><svg class="carta__star" viewBox="0 0 1000 1000" focusable="false"><path fill="currentColor" d="M500,92c-13,110-26,198-59,253-27,43-62,57-107,21l-73-67,44,98c22,46,6,69-47,75l-166,28,166,28c53,6,69,29,47,75l-44,98,73-67c45-36,80-22,107,21,33,55,46,143,59,253,13-110,26-198,59-253,27-43,62-57,107-21l73,67-44-98c-22-46-6-69,47-75l166-28-166-28c-53-6-69-29-47-75l44-98-73,67c-45,36-80,22-107-21C526,290,513,202,500,92Z"/></svg><span>Estela</span></div><p class="carta__texto"><strong>Tomar té matcha</strong> <span>puede reconfortar</span></p></article><p class="carta-fam">Alimentos</p></li></ul>
+    <div class="actions"><a class="btn" href="saberes/index.html">Ver más saberes</a></div>
   </div>
 </section>
 
@@ -128,11 +137,11 @@
       </div>
       <div>
         <h2>Navegación</h2>
-        <ul class="site-footer__nav"><li><a href="sistema/index.html">El sistema</a></li><li><a href="migrana/index.html">La migraña</a></li><li><a href="saberes/index.html">Saberes</a></li><li><a href="acompanar/index.html">Acompañar</a></li><li><a href="recursos/index.html">Recursos</a></li></ul>
+        <ul class="site-footer__nav"><li><a href="sistema/index.html">El sistema</a></li><li><a href="migrana/index.html">La migraña</a></li><li><a href="saberes/index.html">Saberes</a></li><li><a href="acompanar/index.html">Acompañar</a></li></ul>
       </div>
     </div>
   </div>
 </footer>
-<script defer src="js/main.js"></script>
+<script defer src="js/main.js?v=20261215h"></script>
 </body>
 </html>

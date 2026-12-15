@@ -53,6 +53,36 @@
   --tone-3: color-mix(in srgb, var(--color-violeta) 15%, var(--color-papel));
   --tone-4: var(--color-papel);
 
+  /* Cartas de saberes. Pin Exception (DESIGN.md): son figuras del objeto real,
+     así que llevan el degradado impreso de cada mazo, mezclado desde la paleta.
+     La franja central, donde va el texto, siempre es oscura (contraste con papel). */
+  --carta-tinta: var(--color-papel);
+  --carta-indigo: color-mix(in srgb, var(--color-violeta) 48%, var(--color-noche));
+  --carta-hondo: color-mix(in srgb, var(--color-violeta) 26%, var(--color-noche));
+  --carta-magenta: color-mix(in srgb, var(--color-rojo) 58%, var(--color-violeta));
+  --carta-alivio: linear-gradient(172deg,
+    var(--color-rojo) 0%, var(--carta-magenta) 20%, var(--carta-indigo) 46%,
+    var(--carta-hondo) 72%, var(--carta-indigo) 100%);
+  --carta-prevencion: linear-gradient(162deg,
+    var(--color-naranjo) 0%, color-mix(in srgb, var(--color-naranjo) 55%, var(--color-rojo)) 16%,
+    var(--carta-indigo) 42%, var(--carta-hondo) 68%, var(--carta-magenta) 100%);
+  --carta-alimentos: linear-gradient(176deg,
+    var(--color-violeta) 0%, var(--carta-indigo) 24%, var(--carta-hondo) 54%,
+    color-mix(in srgb, var(--color-rojo) 40%, var(--carta-hondo)) 80%, var(--color-naranjo) 100%);
+
+  /* Fases de una crisis (La migraña). Zonas mezcladas con el fondo, para que
+     se adapten solas a la baja estimulación; las fichas de ícono son fijas y llevan tinta noche. */
+  --fase-entre: var(--slot);
+  --fase-prodromo: color-mix(in srgb, var(--color-naranjo) 26%, var(--bg));
+  --fase-aura: color-mix(in srgb, var(--color-naranjo) 58%, var(--bg));
+  --fase-cefalea: color-mix(in srgb, var(--color-rojo) 70%, var(--bg));
+  --fase-postdromo: color-mix(in srgb, var(--color-rojo) 30%, var(--bg));
+  --fase-curva: color-mix(in srgb, var(--color-rojo) 72%, var(--fg));
+  --ficha-prodromo: color-mix(in srgb, var(--color-naranjo) 38%, var(--color-papel));
+  --ficha-aura: var(--color-naranjo);
+  --ficha-cefalea: var(--color-rojo);
+  --ficha-postdromo: color-mix(in srgb, var(--color-rojo) 42%, var(--color-papel));
+
   /* Tipografía */
   --font-sans: Lato, "Helvetica Neue", Arial, sans-serif;
   --fs-display: clamp(2.75rem, 6.2vw, 4.75rem);
@@ -128,7 +158,7 @@
     --selected: color-mix(in srgb, var(--color-violeta) 24%, var(--color-noche));
     --btn-bg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
     --btn-fg: var(--color-noche);
-    --photo-filter: brightness(0.88);
+    --photo-filter: brightness(0.95);
     --tone-1: color-mix(in srgb, var(--color-violeta) 10%, var(--color-noche));
     --tone-2: color-mix(in srgb, var(--color-papel) 5%, var(--color-noche));
     --tone-3: color-mix(in srgb, var(--color-violeta) 20%, var(--color-noche));
@@ -153,7 +183,7 @@
   --selected: color-mix(in srgb, var(--color-violeta) 24%, var(--color-noche));
   --btn-bg: color-mix(in srgb, var(--color-papel) 90%, var(--color-noche));
   --btn-fg: var(--color-noche);
-  --photo-filter: brightness(0.88);
+  --photo-filter: brightness(0.95);
   --tone-1: color-mix(in srgb, var(--color-violeta) 10%, var(--color-noche));
   --tone-2: color-mix(in srgb, var(--color-papel) 5%, var(--color-noche));
   --tone-3: color-mix(in srgb, var(--color-violeta) 20%, var(--color-noche));

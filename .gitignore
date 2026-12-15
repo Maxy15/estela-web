@@ -14,3 +14,6 @@ Thumbs.db
 .claude/
 .impeccable/
 .vscode/
+
+# Fotos originales en alta resolución (la web usa las versiones de assets/img/)
+/fotos-originales/
