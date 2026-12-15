@@ -248,7 +248,7 @@ Acompañar no es resolver. Es creerle, preguntar qué necesita y respetar la res
 
 ### Lo que te dice el dispositivo (`id="dispositivo"`)
 Ilustración estática del disco (intensidad 6, «Necesito silencio»).
-Se prepara cuando no hay crisis y se deja en la puerta o el velador. Durante el dolor basta con girarlo para que sepas cuánto duele, del 1 al 10, y qué necesita, sin tener que explicarlo.
+Se prepara cuando no hay crisis y se deja en la puerta o el velador. Durante el dolor basta con girarlo para que sepas cuánto duele, del 1 al 10, y qué necesita, sin tener que explicarlo. Los mensajes son personalizables para ajustarse a las necesidades de cada persona migrañosa.
 Tu misión es leer la señal y responder con lo que la persona migrañosa necesite. Estos son algunos de los mensajes que se pueden utilizar:
 Necesito silencio · No prendas la luz · Quédate conmigo · Necesito estar sola · Puedes entrar en silencio · Tráeme agua · Tráeme hielo · Ayúdame con mi remedio · Ayúdame a cancelar algo · Necesito comer algo · Llévame al médico
 [REVISAR: confirmar que la escala 1–10 y los once mensajes son los del dispositivo final]

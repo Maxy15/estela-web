@@ -241,6 +241,7 @@
   border-radius: var(--radius-md);
 }
 .stat-item__label { max-width: 24ch; }
+.fuente { font-size: var(--fs-small); line-height: 1.5; color: var(--fg-2); }
 .stat-item .fuente { margin-top: auto; padding-top: var(--space-sm); }
 @media (min-width: 640px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) { .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
@@ -656,12 +657,31 @@
 .meter__track { height: 8px; border-radius: var(--radius-full); background: var(--track); overflow: hidden; }
 .meter__fill { display: block; height: 100%; background: var(--fg); border-radius: var(--radius-full); }
 .meter p:not(.stat) { font-size: var(--fs-body-sm); color: var(--fg-2); }
-.register { display: grid; gap: var(--space-2xl); align-items: center; }
-.register__data { display: grid; gap: var(--space-lg); align-content: center; }
-.register__data .actions { margin-top: var(--space-sm); }
+.register { display: grid; gap: var(--space-2xl); }
+.register__data { display: grid; gap: var(--space-xl); align-content: start; }
+.register__data .section-head { margin: 0; }
+.register .section-head + * { margin-top: 0; }
+.register__data .fuente { margin-top: calc(var(--space-md) * -1); }
 .register .illus { max-width: 520px; width: 100%; justify-self: center; }
+/* Las dos cifras en una sola caja y en la misma escala, para que se vea la brecha */
+.gap-meters {
+  display: grid; gap: var(--space-lg); padding: var(--space-xl) var(--space-lg);
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md);
+}
+.gap-meter { display: grid; grid-template-columns: calc(var(--fs-headline) * 2.7) minmax(0, 1fr); gap: var(--space-md); align-items: start; }
+.gap-meter .stat { font-size: var(--fs-headline); line-height: 1; white-space: nowrap; }
+.gap-meter__bar { display: grid; gap: var(--space-xs); padding-top: calc(var(--fs-headline) * 0.5 - 7px); }
+.gap-meter .meter__track { height: 14px; }
+.gap-meter__bar p { font-size: var(--fs-body-sm); color: var(--fg-2); }
 @media (min-width: 960px) {
-  .register { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-4xl); }
+  .register { grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: var(--space-4xl); justify-content: space-between; }
+  .register .illus { justify-self: end; }
+}
+/* En celular: título, cifras, tarjeta y botón */
+@media (max-width: 959px) {
+  .register__data { display: contents; }
+  .register .section-head { order: 1; } .register .gap-meters { order: 2; } .register .fuente { order: 3; margin-top: calc(var(--space-xl) * -1); }
+  .register .illus { order: 4; } .register .actions { order: 5; }
 }
 .reasons { margin-top: var(--space-2xl); }
 .reasons h3 { font-size: var(--fs-title); font-weight: 900; }
