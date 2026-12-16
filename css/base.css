@@ -4,6 +4,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  scroll-padding-top: var(--nav-height);
   background: var(--bg);
   color-scheme: light;
   scrollbar-color: color-mix(in srgb, var(--fg) 30%, transparent) var(--bg);
